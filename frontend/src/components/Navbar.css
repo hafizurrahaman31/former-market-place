@@ -1,0 +1,184 @@
+/* Navbar Base Styling */
+.custom-navbar {
+  padding: 10px 20px;
+  background-color: #05ae2a; /* Green background */
+  z-index: 1000; /* Keep navbar on top */
+  position: sticky; /* Make navbar sticky */
+  top: 0; /* Aligns to the top */
+  left: 0; /* Aligns to the left */
+  right: 0; /* Aligns to the right */
+  box-shadow: 0 4px 12px rgba(10, 10, 10, 0.1);
+  display: flex;
+  justify-content: space-between; /* Align items horizontally */
+  align-items: center; /* Align items vertically */
+}
+
+/* Brand Styling */
+.custom-brand {
+  color: #fff !important; /* Text color to white */
+}
+
+.custom-brand:hover {
+  color: #f8f9fa; /* Lighter hover effect */
+}
+
+/* Navbar Icons */
+.navbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between icons */
+}
+
+.navbar-toggler, .custom-cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px; /* Set a consistent width */
+  height: 50px; /* Set a consistent height */
+}
+
+/* Sidebar Styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 300px;
+  height: 100%;
+  background-color: #fff;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+  transition: left 0.3s ease;
+  z-index: 1001;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar .close-btn {
+  position: absolute; /* Position for better alignment */
+  top: 10px; /* Adjust vertical position */
+  right: 10px; /* Align to the right */
+  background: transparent;
+  border: none;
+  color: #333;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 60px 20px 20px; /* Avoid overlap with the close button */
+}
+
+.sidebar-nav .nav-item {
+  margin-bottom: 15px;
+}
+
+.sidebar-nav .nav-link {
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* Button Styles */
+.btn-outline-success {
+  color: #05ae2a; /* Button text color */
+  border-color: #05ae2a; /* Button border color */
+}
+
+.btn-outline-success:hover {
+  background-color: #05ae2a; /* Button hover background */
+  color: white; /* Button hover text color */
+}
+
+.btn-success {
+  background-color: #05ae2a; /* Button background */
+  color: white; /* Button text color */
+}
+
+.btn-success:hover {
+  background-color: #048c2e; /* Darker green on hover */
+}
+
+/* Logout Button Styling */
+.logout-btn {
+  background: none;
+  border: none;
+  color: white; 
+  background-color: red;
+  padding: 10px 15px; /* Padding for better appearance */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer;
+}
+
+/* Cart Button Styling */
+.custom-cart-btn {
+  color: #fff !important; /* Cart button text color to white */
+  font-size: 24px; /* Adjusted font size for uniformity */
+  position: relative; /* Add relative positioning */
+}
+
+/* Badge Styling */
+.badge {
+  background-color: #ff4d4d; /* Brighter red for more contrast */
+  color: white; /* Keep text color white for better readability */
+  border-radius: 50%; /* Circular shape */
+  padding: 4px; /* Adjust padding for better visibility */
+  position: absolute; /* Use absolute positioning */
+  top: -12px; /* Adjust position slightly higher */
+  right: -12px; /* Adjust position slightly more to the right */
+  font-size: 12px; /* Set a readable font size */
+  font-weight: bold; /* Make the number bold */
+  min-width: 20px; /* Adjust minimum width */
+  text-align: center; /* Center the text */
+  z-index: 1; /* Ensure it's above other elements */
+}
+
+/* Toggle Button Styling */
+.navbar-toggler {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  color: white; /* Set color for toggle icons */
+  font-size: 24px; /* Adjusted font size for uniformity */
+}
+
+/* Logo Styling */
+.custom-logo {
+  max-height: 80px;
+  padding: 5px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.custom-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .navbar-icons {
+    gap: 5px; /* Reduce gap on smaller screens */
+  }
+
+  .navbar-toggler, .custom-cart-btn {
+    width: 50px; /* Keep consistent size for mobile */
+    height: 50px; /* Keep consistent size for mobile */
+  }
+
+  .sidebar {
+    width: 80%; /* Full width on mobile */
+    left: -80%; /* Hide off-screen */
+  }
+
+  .sidebar.open {
+    left: 0; /* Slide in */
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-toggler, .custom-cart-btn {
+    width: 50px; /* Consistent size for smaller screens */
+    height: 50px; /* Consistent size for smaller screens */
+  }
+}
